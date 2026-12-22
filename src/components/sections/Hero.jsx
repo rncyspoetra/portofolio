@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Download, MessageCircle, AlertCircle } from 'lucide-react';
+import { Download, MessageCircle, AlertCircle, Code2, Workflow, Database } from 'lucide-react';
 import { useReducedMotion } from 'motion/react';
 import * as m from 'motion/react-m';
 import { profile } from '../../data/profile';
@@ -23,10 +23,10 @@ export default function Hero() {
     prefersReducedMotion
       ? {}
       : {
-          initial: { opacity: 0, y },
-          animate: { opacity: 1, y: 0 },
-          transition: { duration: 0.5, delay, ease: [0.22, 1, 0.36, 1] },
-        };
+        initial: { opacity: 0, y },
+        animate: { opacity: 1, y: 0 },
+        transition: { duration: 0.5, delay, ease: [0.22, 1, 0.36, 1] },
+      };
 
   return (
     <section
@@ -107,25 +107,114 @@ export default function Hero() {
             )}
           </div>
 
-          {/* Kolom Kanan (disembunyikan pada mobile, ukuran proporsional di desktop) */}
+          {/* Kolom Kanan (disembunyikan pada mobile, komposisi editorial berlapis di desktop) */}
           <m.div
             initial={prefersReducedMotion ? false : { opacity: 0, scale: 0.96 }}
             animate={prefersReducedMotion ? false : { opacity: 1, scale: 1 }}
             transition={{ duration: 0.55, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
             className="hidden lg:block lg:col-span-5"
           >
-            <div className="relative mx-auto max-w-[320px] xl:max-w-[360px]">
-              <div className="overflow-hidden rounded-2xl border border-soft-beige bg-sand shadow-sm">
-                <img
-                  src={profile.photos.hero}
-                  alt={profile.photos.heroAlt}
-                  width={360}
-                  height={450}
-                  loading="eager"
-                  fetchPriority="high"
-                  className="aspect-[4/5] w-full object-cover object-top"
-                />
+            <div className="relative mx-auto max-w-[320px] xl:max-w-[350px] py-3">
+              {/* Elemen dekoratif abstrak & geometris di belakang foto */}
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute -right-10 -top-6 h-52 w-52 rounded-full bg-muted-gold/15 blur-2xl"
+              />
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute -bottom-6 -left-10 h-44 w-44 rounded-full bg-sand"
+              />
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute -inset-3.5 rounded-[1.75rem] border border-muted-gold/25"
+              />
+
+              {/* Garis aksen editorial tipis */}
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute -top-7 left-6 flex items-center gap-2"
+              >
+                <span className="h-px w-10 bg-muted-gold/60" />
+                <span className="h-1.5 w-1.5 rounded-full bg-muted-gold" />
               </div>
+
+              {/* Layered offset background card */}
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-x-0 inset-y-3 translate-x-3 translate-y-3 rounded-2xl border border-soft-beige bg-sand/90"
+              />
+
+              {/* Frame utama foto dengan mat off-white & subtle shadow */}
+              <div className="relative overflow-hidden rounded-2xl border border-soft-beige bg-off-white p-2 shadow-md">
+                <div className="overflow-hidden rounded-xl bg-sand">
+                  <img
+                    src={profile.photos.hero}
+                    alt={profile.photos.heroAlt}
+                    width={350}
+                    height={438}
+                    loading="eager"
+                    fetchPriority="high"
+                    className="aspect-[4/5] w-full object-cover object-top"
+                  />
+                </div>
+              </div>
+
+              {/* Floating label: Software Development */}
+              <m.div
+                aria-hidden="true"
+                animate={prefersReducedMotion ? undefined : { y: [0, -5, 0] }}
+                transition={
+                  prefersReducedMotion
+                    ? undefined
+                    : { duration: 5.5, repeat: Infinity, ease: 'easeInOut' }
+                }
+                className="pointer-events-none absolute -left-10 top-40 flex items-center gap-2 rounded-xl border border-soft-beige bg-off-white/95 px-3 py-2 shadow-sm"
+              >
+                <span className="flex h-6 w-6 items-center justify-center rounded-lg bg-sand text-muted-gold-text">
+                  <Code2 className="h-3.5 w-3.5" />
+                </span>
+                <span className="text-xs font-semibold text-charcoal whitespace-nowrap">
+                  Software Development
+                </span>
+              </m.div>
+
+              {/* Floating label: AI Automation */}
+              <m.div
+                aria-hidden="true"
+                animate={prefersReducedMotion ? undefined : { y: [0, 5, 0] }}
+                transition={
+                  prefersReducedMotion
+                    ? undefined
+                    : { duration: 6.2, repeat: Infinity, ease: 'easeInOut', delay: 0.4 }
+                }
+                className="pointer-events-none absolute -right-10 top-1/2 -translate-y-1/2 flex items-center gap-2 rounded-xl border border-soft-beige bg-off-white/95 px-3 py-2 shadow-sm"
+              >
+                <span className="flex h-6 w-6 items-center justify-center rounded-lg bg-charcoal text-cream">
+                  <Workflow className="h-3.5 w-3.5" />
+                </span>
+                <span className="text-xs font-semibold text-charcoal whitespace-nowrap">
+                  AI Automation
+                </span>
+              </m.div>
+
+              {/* Floating label: Data & Administration */}
+              <m.div
+                aria-hidden="true"
+                animate={prefersReducedMotion ? undefined : { y: [0, -4, 0] }}
+                transition={
+                  prefersReducedMotion
+                    ? undefined
+                    : { duration: 5.8, repeat: Infinity, ease: 'easeInOut', delay: 0.8 }
+                }
+                className="pointer-events-none absolute -left-8 bottom-10 flex items-center gap-2 rounded-xl border border-soft-beige bg-off-white/95 px-3 py-2 shadow-sm"
+              >
+                <span className="flex h-6 w-6 items-center justify-center rounded-lg bg-sand text-muted-gold-text">
+                  <Database className="h-3.5 w-3.5" />
+                </span>
+                <span className="text-xs font-semibold text-charcoal whitespace-nowrap">
+                  Data & Administration
+                </span>
+              </m.div>
             </div>
           </m.div>
         </div>

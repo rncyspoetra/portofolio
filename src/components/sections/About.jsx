@@ -30,21 +30,21 @@ export default function About() {
           </ScrollReveal>
 
           <ScrollReveal delay={0.14} className="lg:col-span-5">
-            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
+            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
               {profile.about.highlights.map((item, idx) => {
                 const Icon = highlightIcons[idx % highlightIcons.length];
                 return (
                   <div
                     key={item.title}
-                    className="rounded-xl border border-soft-beige bg-off-white p-5 transition-colors hover:border-muted-gold/70"
+                    className="rounded-xl border border-soft-beige bg-off-white px-4 py-3 transition-colors hover:border-muted-gold/70"
                   >
-                    <div className="flex items-start gap-3.5">
-                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-cream border border-soft-beige text-muted-gold">
-                        <Icon className="h-5 w-5" aria-hidden="true" />
+                    <div className="flex items-start gap-3">
+                      <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-cream border border-soft-beige text-muted-gold">
+                        <Icon className="h-4 w-4" aria-hidden="true" />
                       </div>
                       <div>
-                        <h3 className="text-base font-semibold text-charcoal">{item.title}</h3>
-                        <p className="mt-1 text-sm leading-relaxed text-warm-gray">
+                        <h3 className="text-sm font-semibold text-charcoal">{item.title}</h3>
+                        <p className="mt-0.5 text-xs leading-relaxed text-warm-gray">
                           {item.description}
                         </p>
                       </div>

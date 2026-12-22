@@ -18,11 +18,9 @@ export const profile = {
     graduation: graduationPhoto,
     graduationAlt: 'Foto wisuda Bagas Adi Rency Saputra di Universitas Islam Lamongan',
   },
-  // Tambahkan file CV PDF ke src/assets/ lalu import atau isi path-nya di sini
   cv: {
-    url: null,
+    url: 'https://nxpqbsfhhnrumojkkmuy.supabase.co/storage/v1/object/public/portfolio-assets/cv/Admin.pdf',
     fileName: 'CV_Bagas_Adi_Rency_Saputra.pdf',
-    statusNote: 'File CV PDF belum tersedia di folder assets (siap dihubungkan).',
   },
   contact: {
     whatsappNumber: `+6289644095587`,

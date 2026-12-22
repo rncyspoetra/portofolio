@@ -16,7 +16,7 @@ const imageByFilename = Object.fromEntries(
 const certificateRecords = [
   {
     id: 'certificate-of-completion-coding-camp',
-    name: 'Coding Camp 2025 Final Transcript',
+    name: 'Certificate of Completion',
     issuer: 'Dicoding & DBS Foundation',
     imageFile: 'Certificate of Completion Coding Camp.webp',
     downloadName: 'Certificate of Completion Coding Camp.pdf',
@@ -24,8 +24,17 @@ const certificateRecords = [
       'https://nxpqbsfhhnrumojkkmuy.supabase.co/storage/v1/object/public/portfolio-assets/certificates/Certificate%20of%20Completion%20Coding%20Camp.pdf',
   },
   {
+    id: 'microsoft-excel-intermediate',
+    name: 'Microsoft Excel Intermediate',
+    issuer: 'MySkill',
+    imageFile: 'Microsoft Excel Intermediate.webp',
+    downloadName: 'Microsoft Excel Intermediate.pdf',
+    fileUrl:
+      'https://nxpqbsfhhnrumojkkmuy.supabase.co/storage/v1/object/public/portfolio-assets/certificates/Microsoft%20Excel%20Intermediate.pdf',
+  },
+  {
     id: 'belajar-pengembangan-web-intermediate',
-    name: 'Belajar Pengembangan Web Intermediate',
+    name: 'Pengembangan Web Intermediate',
     issuer: 'Dicoding Indonesia',
     imageFile: 'Belajar Pengembangan Web Intermediate.webp',
     downloadName: 'Belajar Pengembangan Web Intermediate.pdf',
@@ -34,7 +43,7 @@ const certificateRecords = [
   },
   {
     id: 'belajar-fundamental-front-end-web-development',
-    name: 'Belajar Fundamental Front-End Web Development',
+    name: 'Fundamental Front-End Web',
     issuer: 'Dicoding Indonesia',
     imageFile: 'Belajar Fundamental Front-End Web Development.webp',
     downloadName: 'Belajar Fundamental Front-End Web Development.pdf',
@@ -43,7 +52,7 @@ const certificateRecords = [
   },
   {
     id: 'belajar-fundamental-back-end-dengan-javascript',
-    name: 'Belajar Fundamental Back-End dengan JavaScript',
+    name: 'Fundamental Back-End JavaScript',
     issuer: 'Dicoding Indonesia',
     imageFile: 'Belajart Fundamental Back-End dengan Javascript.webp',
     downloadName: 'Belajart Fundamental Back-End dengan Javascript.pdf',
@@ -61,7 +70,7 @@ const certificateRecords = [
   },
   {
     id: 'prompt-engineering-untuk-software-developer',
-    name: 'Prompt Engineering untuk Software Developer',
+    name: 'Prompt Engineering',
     issuer: 'Dicoding Indonesia',
     imageFile: 'Prompt Engineering untuk Software Developer.webp',
     downloadName: 'Prompt Engineering untuk Software Developer.pdf',
@@ -70,7 +79,7 @@ const certificateRecords = [
   },
   {
     id: 'belajar-dasar-git-dengan-github',
-    name: 'Belajar Dasar Git dengan GitHub',
+    name: 'Git dengan GitHub',
     issuer: 'Dicoding Indonesia',
     imageFile: 'Belajar Dasar Git dengan GitHub.webp',
     downloadName: 'Belajar Dasar Git dengan GitHub.pdf',
@@ -79,7 +88,7 @@ const certificateRecords = [
   },
   {
     id: 'memulai-pemrograman-dengan-python',
-    name: 'Memulai Pemrograman dengan Python',
+    name: 'Pemrograman dengan Python',
     issuer: 'Dicoding Indonesia',
     imageFile: 'Memulai Pemrograman dengan Python.webp',
     downloadName: 'Memulai Pemrograman dengan Python.pdf',
@@ -94,15 +103,6 @@ const certificateRecords = [
     downloadName: 'Programming Logic 101.pdf',
     fileUrl:
       'https://nxpqbsfhhnrumojkkmuy.supabase.co/storage/v1/object/public/portfolio-assets/certificates/Programming%20Logic%20101.pdf',
-  },
-  {
-    id: 'microsoft-excel-intermediate',
-    name: 'Microsoft Excel Intermediate',
-    issuer: 'Sertifikasi Pelatihan Excel',
-    imageFile: 'Microsoft Excel Intermediate.webp',
-    downloadName: 'Microsoft Excel Intermediate.pdf',
-    fileUrl:
-      'https://nxpqbsfhhnrumojkkmuy.supabase.co/storage/v1/object/public/portfolio-assets/certificates/Microsoft%20Excel%20Intermediate.pdf',
   },
 ];
 
